@@ -33,7 +33,7 @@
 	},
 	"dependencies": {
 		"@modelcontextprotocol/sdk": "1.32.2",
-		"axios": "1.20.0",
+		"axios": "1.22.0",
 		"yanki-connect": "4.0.12",
 		"zod": "4.6.7"
 	},
